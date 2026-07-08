@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planejamento Agosto 2025 — Pousada das Missões</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --laranja: #E07B20;
+  --verde: #1A6B2F;
+  --marrom: #5C3A1E;
+  --amarelo: #F5A623;
+  --rosa: #C2185B;
+  --azul: #1565C0;
+  --preto: #111111;
+  --branco: #FFFFFF;
+  --cinza-claro: #F4F1EC;
+  --cinza-medio: #E2DDD6;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Nunito', sans-serif; background: var(--cinza-claro); color: var(--preto); }
+.header { background: var(--preto); padding: 28px 32px 24px; position: relative; overflow: hidden; }
+.header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, var(--laranja), var(--amarelo), var(--verde)); }
+.header-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.header-logo { font-family: 'Bebas Neue', sans-serif; font-size: 28px; color: var(--branco); letter-spacing: 2px; }
+.header-logo span { color: var(--laranja); }
+.header-badge { background: var(--laranja); color: var(--branco); font-size: 12px; font-weight: 800; padding: 6px 14px; border-radius: 20px; letter-spacing: 1px; text-transform: uppercase; }
+.header-title { font-family: 'Bebas Neue', sans-serif; font-size: 48px; color: var(--branco); letter-spacing: 3px; margin-top: 12px; line-height: 1; }
+.header-title span { color: var(--laranja); }
+.header-sub { font-size: 13px; color: rgba(255,255,255,0.55); margin-top: 6px; font-weight: 600; }
+.stats-bar { background: var(--laranja); padding: 14px 32px; }
+.stats-inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 32px; flex-wrap: wrap; }
+.stat { display: flex; align-items: center; gap: 8px; color: var(--branco); font-size: 13px; font-weight: 700; }
+.stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 22px; }
+.tabs { background: var(--preto); border-top: 1px solid rgba(255,255,255,0.08); }
+.tabs-inner { max-width: 1100px; margin: 0 auto; display: flex; }
+.tab { padding: 14px 28px; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; color: rgba(255,255,255,0.4); border-bottom: 3px solid transparent; transition: all 0.2s; }
+.tab.active { color: var(--laranja); border-bottom-color: var(--laranja); }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.main { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+.bloco { margin-bottom: 40px; }
+.bloco-header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; padding: 14px 20px; border-radius: 10px; }
+.bloco-header.b1 { background: var(--laranja); }
+.bloco-header.b2 { background: var(--verde); }
+.bloco-header.b3 { background: var(--marrom); }
+.bloco-header.b4 { background: var(--azul); }
+.bloco-num { font-family: 'Bebas Neue', sans-serif; font-size: 36px; color: rgba(255,255,255,0.3); letter-spacing: 2px; line-height: 1; }
+.bloco-info { flex: 1; }
+.bloco-titulo { font-family: 'Bebas Neue', sans-serif; font-size: 18px; color: var(--branco); letter-spacing: 2px; }
+.bloco-sub { font-size: 11px; color: rgba(255,255,255,0.7); font-weight: 600; margin-top: 2px; }
+.bloco-count { background: rgba(255,255,255,0.2); color: var(--branco); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 20px; white-space: nowrap; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.card { background: var(--branco); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.07); transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+.card-top { padding: 16px 18px 12px; border-bottom: 1px solid var(--cinza-medio); display: flex; align-items: flex-start; gap: 12px; }
+.card-num { font-family: 'Bebas Neue', sans-serif; font-size: 36px; color: var(--laranja); line-height: 1; min-width: 38px; }
+.card-num.verde { color: var(--verde); }
+.card-num.marrom { color: var(--marrom); }
+.card-num.azul { color: var(--azul); }
+.card-num.rosa { color: var(--rosa); }
+.card-info { flex: 1; }
+.card-titulo { font-size: 13px; font-weight: 800; color: var(--preto); line-height: 1.3; }
+.card-semana { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-top: 5px; text-transform: uppercase; letter-spacing: 0.5px; }
+.tag-pousada { background: #FEF3E0; color: #C06010; }
+.tag-destino { background: #E8F4EC; color: #1A6B2F; }
+.tag-casal { background: #FCE4EC; color: #AD1457; }
+.tag-historia { background: #E3F2FD; color: #1565C0; }
+.tag-agencias { background: #EDE7F6; color: #4527A0; }
+.paginas { padding: 14px 18px 16px; }
+.paginas-label { font-size: 10px; font-weight: 800; color: var(--cinza-medio); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+.pagina { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px dashed var(--cinza-medio); }
+.pagina:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.pag-badge { display: inline-block; font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 4px; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.5px; }
+.pag-capa { background: var(--preto); color: var(--branco); }
+.pag-meio { background: var(--verde); color: var(--branco); }
+.pag-cta { background: var(--laranja); color: var(--branco); }
+.pag-meio-rosa { background: var(--rosa); color: var(--branco); }
+.pag-titulo { font-size: 11px; font-weight: 800; color: var(--preto); margin-bottom: 2px; line-height: 1.3; }
+.pag-sub { font-size: 10px; font-weight: 600; color: #777; margin-bottom: 3px; line-height: 1.3; }
+.pag-texto { font-size: 12px; color: #555; line-height: 1.55; }
+.video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.video-card { background: var(--branco); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.07); }
+.video-thumb { height: 90px; display: flex; align-items: center; justify-content: center; position: relative; }
+.vt1 { background: linear-gradient(135deg, #1A3A1A, #E07B20); }
+.vt2 { background: linear-gradient(135deg, #111, #1A6B2F); }
+.vt3 { background: linear-gradient(135deg, #3A1A00, #F5A623); }
+.vt4 { background: linear-gradient(135deg, #003A5C, #E07B20); }
+.vt5 { background: linear-gradient(135deg, #1A1A3A, #5C3A1E); }
+.vt6 { background: linear-gradient(135deg, #3A0010, #C2185B); }
+.vt7 { background: linear-gradient(135deg, #001A3A, #1565C0); }
+.vt8 { background: linear-gradient(135deg, #1A3A00, #1A6B2F); }
+.vt9 { background: linear-gradient(135deg, #3A1A00, #E07B20); }
+.vt10 { background: linear-gradient(135deg, #111, #5C3A1E); }
+.vt-num { font-family: 'Bebas Neue', sans-serif; font-size: 52px; color: rgba(255,255,255,0.15); position: absolute; left: 14px; }
+.vt-play { width: 36px; height: 36px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.5); display: flex; align-items: center; justify-content: center; color: white; font-size: 14px; }
+.vt-tag { position: absolute; bottom: 8px; right: 10px; font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 8px; text-transform: uppercase; }
+.vtag-estrutura { background: var(--laranja); color: white; }
+.vtag-exp { background: var(--verde); color: white; }
+.vtag-hist { background: var(--azul); color: white; }
+.vtag-casal { background: var(--rosa); color: white; }
+.video-body { padding: 14px 18px 16px; }
+.video-titulo { font-size: 12px; font-weight: 800; color: var(--preto); margin-bottom: 8px; line-height: 1.3; }
+.video-formato { display: inline-block; font-size: 9px; font-weight: 700; padding: 2px 8px; border-radius: 10px; background: #F4F1EC; color: #777; margin-bottom: 10px; text-transform: uppercase; }
+.cena { display: flex; gap: 8px; margin-bottom: 8px; align-items: flex-start; }
+.cena:last-of-type { margin-bottom: 0; }
+.cena-n { min-width: 18px; height: 18px; border-radius: 50%; background: var(--laranja); color: white; font-size: 8px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+.cena-n.v { background: var(--verde); }
+.cena-n.m { background: var(--marrom); }
+.cena-n.r { background: var(--rosa); }
+.cena-txt { font-size: 10px; color: #555; line-height: 1.5; }
+.cena-txt strong { color: var(--preto); font-weight: 800; }
+.leg-box { margin-top: 10px; background: #F4F1EC; border-left: 3px solid var(--laranja); border-radius: 0 6px 6px 0; padding: 8px 12px; }
+.leg-label { font-size: 9px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--laranja); margin-bottom: 3px; }
+.leg-txt { font-size: 10px; color: #555; font-style: italic; line-height: 1.5; }
+.footer { background: var(--preto); padding: 24px 32px; text-align: center; margin-top: 20px; }
+.footer-txt { font-size: 12px; color: rgba(255,255,255,0.4); font-weight: 600; }
+.footer-txt span { color: var(--laranja); }
+@media(max-width:768px){ .grid,.video-grid{grid-template-columns:1fr;} .main,.header,.stats-bar,.footer{padding-left:20px;padding-right:20px;} }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div>
+      <div class="header-logo">Pousada das <span>Missões</span></div>
+      <div class="header-title">PLANEJAMENTO <span>AGOSTO</span> 2025</div>
+      <div class="header-sub">@pousadadasmissoes · São Miguel das Missões, RS</div>
+    </div>
+    <div class="header-badge">18 Carrosséis + 10 Vídeos</div>
+  </div>
+</div>
+
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat"><span class="stat-num">18</span> carrosséis</div>
+    <div class="stat"><span class="stat-num">10</span> ideias de vídeo</div>
+    <div class="stat"><span class="stat-num">4-5</span> páginas por carrossel</div>
+    <div class="stat"><span class="stat-num">4</span> semanas de conteúdo</div>
+  </div>
+</div>
+
+<div class="tabs">
+  <div class="tabs-inner">
+    <div class="tab active" onclick="showTab('carrosseis')">📋 18 Carrosséis</div>
+    <div class="tab" onclick="showTab('videos')">🎬 10 Vídeos</div>
+  </div>
+</div>
+
+<!-- ABA CARROSSÉIS -->
+<div id="carrosseis" class="tab-content active">
+<div class="main">
+
+<!-- BLOCO 1: POUSADA -->
+<div class="bloco">
+  <div class="bloco-header b1">
+    <div class="bloco-num">01</div>
+    <div class="bloco-info">
+      <div class="bloco-titulo">A POUSADA — ESTRUTURA E EXPERIÊNCIA</div>
+      <div class="bloco-sub">12 carrosséis mostrando tudo que a pousada oferece</div>
+    </div>
+    <div class="bloco-count">Posts 01 ao 12</div>
+  </div>
+  <div class="grid">
+
+    <!-- 01 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">01</div><div class="card-info"><div class="card-titulo">Como é uma noite na Pousada das Missões</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Uma noite aqui muda a viagem.</div><div class="pag-sub">Do check-in ao café da manhã.</div><div class="pag-texto">Chegada na pousada, quarto pronto, passeio no Patrimônio, espetáculo à noite e café caprichado de manhã. Tudo isso numa única estadia.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Chegada e check-in.</div><div class="pag-sub">Quarto pronto, você recebido.</div><div class="pag-texto">Você deixa as malas e já está no clima. A pousada é temática jesuítico-guarani e a imersão começa antes de sair pra visitar.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Tarde no Patrimônio Mundial.</div><div class="pag-sub">A passos daqui.</div><div class="pag-texto">Você sai da pousada e em minutos está no sítio arqueológico. Aproveita a tarde toda, fica pro pôr do sol e ainda volta a pé.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Espetáculo à noite.</div><div class="pag-sub">Projeção histórica nas paredes do Patrimônio.</div><div class="pag-texto">Depois do jantar, o Espetáculo de Som e Luz. Você assiste e volta pra pousada caminhando. Sem carro, sem pressa.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Reserve a sua noite.</div><div class="pag-sub">WhatsApp ou direct.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 02 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">02</div><div class="card-info"><div class="card-titulo">A pousada por dentro — cada espaço tem história</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Cada canto tem identidade.</div><div class="pag-sub">Pousada temática jesuítico-guarani.</div><div class="pag-texto">Você entra e já está dentro da cultura missioneira. Do corredor ao quarto, cada detalhe remete à história dos Sete Povos.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">O corredor coberto de tijolo.</div><div class="pag-sub">Identidade que aparece antes do quarto.</div><div class="pag-texto">Antes de abrir a porta do quarto, você já está imerso. O corredor de tijolo aparente e o jardim ao redor já contam a história.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">O quarto preparado com cuidado.</div><div class="pag-sub">Aconchegante e bem organizado.</div><div class="pag-texto">Cama arrumada, decoração regional e luz natural. Tudo pronto pra você chegar e se sentir em casa desde o primeiro momento.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Área externa e jardim.</div><div class="pag-sub">Espaço pra respirar entre os passeios.</div><div class="pag-texto">Área verde, espaços abertos e ambiente tranquilo pra descansar entre uma visita e outra. Sem correria.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Vem conhecer de perto.</div><div class="pag-sub">Reserve pelo WhatsApp.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 03 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">03</div><div class="card-info"><div class="card-titulo">Casal nas Missões — 2 dias para dois</div><span class="card-semana tag-casal">Casal</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">2 dias nas Missões para dois.</div><div class="pag-sub">Uma viagem que fica na memória.</div><div class="pag-texto">Patrimônio Mundial, pôr do sol, espetáculo à noite e café da manhã caprichado. Dois dias que valem muito mais do que parecem.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio-rosa">Página 2</span><div class="pag-titulo">Dia 1: chegada e Patrimônio.</div><div class="pag-sub">Pôr do sol e espetáculo no mesmo dia.</div><div class="pag-texto">Chegam na pousada, vão direto ao sítio. Ficam pro pôr do sol e à noite o Espetáculo de Som e Luz fecha o dia de um jeito que nenhum jantar consegue.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio-rosa">Página 3</span><div class="pag-titulo">Dia 2: Museu, Fonte e calma.</div><div class="pag-sub">Os lugares que quase ninguém visita.</div><div class="pag-texto">Depois do café da manhã, Museu Missioneiro e Fonte Missioneira. Lugares com história profunda que pedem calma pra entender.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio-rosa">Página 4</span><div class="pag-titulo">Suíte especial a pedido.</div><div class="pag-sub">Tudo preparado antes de vocês chegarem.</div><div class="pag-texto">Decoração personalizada e espumante gelado esperando. É só avisar com antecedência e a gente cuida de tudo.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Garante a data de vocês.</div><div class="pag-sub">WhatsApp ou direct.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 04 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">04</div><div class="card-info"><div class="card-titulo">O café da manhã que você não esperava</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">A mesa já está pronta.</div><div class="pag-sub">Antes de você descer.</div><div class="pag-texto">Pão do índio, favo de mel e bolo de butiá. Receitas da região que você não encontra em qualquer lugar. Incluso em todas as diárias.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Pão do índio.</div><div class="pag-sub">Receita regional única.</div><div class="pag-texto">Uma receita que tem raiz na cultura local. Quem prova pela primeira vez sempre pergunta como faz.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Favo de mel e bolo de butiá.</div><div class="pag-sub">Sabores que marcam.</div><div class="pag-texto">Mel natural e bolo feito com butiá, fruta nativa do RS. Sabores que você carrega na memória muito depois da viagem.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Incluso na diária.</div><div class="pag-sub">Sem taxa extra.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 05 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">05</div><div class="card-info"><div class="card-titulo">Por que a localização da pousada muda tudo</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Ao lado do Patrimônio Mundial.</div><div class="pag-sub">A localização que define a experiência.</div><div class="pag-texto">A portaria do sítio arqueológico fica a passos daqui. Você vai, volta e vai de novo sem precisar de carro ou planejamento de deslocamento.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Pôr do sol e volta a pé.</div><div class="pag-sub">Sem táxi, sem estacionamento.</div><div class="pag-texto">Você fica pro pôr do sol no sítio e volta pra pousada caminhando. Ninguém te apressando, nenhuma logística pra resolver.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Espetáculo à noite, pousada ao lado.</div><div class="pag-sub">Termina e já tá em casa.</div><div class="pag-texto">Depois do Espetáculo de Som e Luz você caminha até a pousada. Sem pressa, sem esperar carro. É essa a diferença de estar no lugar certo.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Manhã tranquila no sítio.</div><div class="pag-sub">Luz baixa e pouquíssima gente.</div><div class="pag-texto">Acorda, toma o café e entra no sítio com o sol ainda baixo. A luz mais bonita do dia e tranquilidade total.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Localização única.</div><div class="pag-sub">Reserve pelo WhatsApp.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 06 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">06</div><div class="card-info"><div class="card-titulo">Estrutura pra grupos e famílias</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">A pousada recebe todo mundo.</div><div class="pag-sub">Família, amigos ou comitiva.</div><div class="pag-texto">A pousada tem 27 apartamentos e estrutura completa pra receber grupos com conforto. Churrasqueira, cozinha e café da manhã pra todo mundo junto.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Reserva simplificada.</div><div class="pag-sub">Um contato resolve tudo.</div><div class="pag-texto">Você fala com a gente uma vez, informa o grupo e as datas, e a gente organiza tudo. Sem burocracia, sem intermediário.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Café da manhã pra todo mundo.</div><div class="pag-sub">Organizado e farto.</div><div class="pag-texto">Mesa preparada pra receber o grupo com organização. Todo mundo sentado junto, receitas da região e um começo de dia que já é parte da experiência.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Churrasqueira e cozinha disponíveis.</div><div class="pag-sub">Estrutura pra se sentir em casa.</div><div class="pag-texto">Depois de um dia no Patrimônio, reúne o grupo na churrasqueira. A estrutura está aqui, é só aproveitar.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Me conta o grupo.</div><div class="pag-sub">Confirmo disponibilidade rápido.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 07 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">07</div><div class="card-info"><div class="card-titulo">O que está incluso na diária — sem surpresa</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Sem surpresa na saída.</div><div class="pag-sub">Tudo combinado antes de você chegar.</div><div class="pag-texto">Você sabe exatamente pelo que está pagando antes de fazer a reserva. Transparência do início ao fim.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Café da manhã incluso.</div><div class="pag-sub">Todo dia, sem exceção.</div><div class="pag-texto">Pão do índio, favo de mel, bolo de butiá e muito mais. Incluso na diária, sem taxa extra.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Estacionamento no local.</div><div class="pag-sub">Seu carro fica aqui.</div><div class="pag-texto">Você deixa o carro na pousada e vai ao Patrimônio a pé. Organizado e sem custo adicional.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Wi-fi e conforto.</div><div class="pag-sub">O essencial com cuidado.</div><div class="pag-texto">Wi-fi, água quente e roupa de cama limpa. Tudo incluso sem você precisar perguntar.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Quer saber o valor?</div><div class="pag-sub">Me conta quantos dias.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 08 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">08</div><div class="card-info"><div class="card-titulo">Depoimentos — o que os hóspedes falam depois</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Não é o que a gente diz.</div><div class="pag-sub">É o que quem veio sentiu.</div><div class="pag-texto">Depoimento de hóspede vale mais que qualquer texto de marketing. Veja o que as pessoas levam das Missões.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">[Depoimento real 1]</div><div class="pag-sub">Nome e cidade.</div><div class="pag-texto">Inserir frase real de hóspede. Quanto mais específica e emocional, melhor.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">[Depoimento real 2]</div><div class="pag-sub">Nome e cidade.</div><div class="pag-texto">Inserir depoimento sobre o Patrimônio, o espetáculo ou o café da manhã.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">[Depoimento real 3]</div><div class="pag-sub">Nome e cidade.</div><div class="pag-texto">Inserir depoimento sobre o atendimento ou a localização da pousada.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">A próxima pode ser a sua.</div><div class="pag-sub">Reserve pelo WhatsApp.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 09 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">09</div><div class="card-info"><div class="card-titulo">Como reservar — mais simples do que parece</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Reservar é simples.</div><div class="pag-sub">Tudo pelo WhatsApp.</div><div class="pag-texto">Sem formulário, sem cadastro, sem burocracia. Você manda mensagem e a gente resolve tudo rapidinho.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Passo 1: me conta o grupo e as datas.</div><div class="pag-sub">Com isso já consigo te passar as condições.</div><div class="pag-texto">Não precisa preencher nada. Só me diz quantas pessoas são e quando querem vir.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Passo 2: confirmamos disponibilidade.</div><div class="pag-sub">Resposta rápida.</div><div class="pag-texto">Verifico o calendário e já retorno com disponibilidade e valor. Sem esperar dias.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Passo 3: reserva confirmada.</div><div class="pag-sub">A gente te manda dicas da região.</div><div class="pag-texto">Com a reserva feita, você já recebe sugestões do que ver e onde comer.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Manda mensagem agora.</div><div class="pag-sub">A gente responde rápido.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">10</div><div class="card-info"><div class="card-titulo">Agosto nas Missões — o destino no final do inverno</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Agosto tem um clima especial.</div><div class="pag-sub">Inverno indo embora, calor chegando.</div><div class="pag-texto">Agosto nas Missões é o mês da transição. Dias mais longos, luz que muda, e o sítio arqueológico em condições perfeitas pra visitar.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Luz de agosto é diferente.</div><div class="pag-sub">Fim de inverno tem uma luz única.</div><div class="pag-texto">A luz do final do inverno no sítio arqueológico cria uma atmosfera que não existe em nenhum outro mês. Fotos completamente diferentes.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Dias mais longos.</div><div class="pag-sub">Mais tempo pra aproveitar.</div><div class="pag-texto">Com os dias crescendo, você tem mais horas de luz pra visitar o Patrimônio, o Museu e a Fonte sem pressa.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Agosto é uma boa época.</div><div class="pag-sub">Reserve pelo WhatsApp.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">11</div><div class="card-info"><div class="card-titulo">Perguntas que todo mundo faz antes de vir</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Dúvidas antes de reservar?</div><div class="pag-sub">Respondo as mais comuns aqui.</div><div class="pag-texto">Quase todo mundo que planeja a primeira visita tem as mesmas perguntas. Reunimos as principais pra você chegar com tudo resolvido.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Precisa de carro?</div><div class="pag-sub">Carro é o mais prático.</div><div class="pag-texto">De carro você tem mais liberdade. Mas tem ônibus de Santo Ângelo também. Chegando na cidade, a pousada fica a passos do Patrimônio.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Quantos dias são ideais?</div><div class="pag-sub">Dois dias é o mínimo pra viver de verdade.</div><div class="pag-texto">Com 1 dia você vê o sítio. Com 2 dias você adiciona o Espetáculo, a Fonte e o Museu. A diferença entre ver e viver as Missões é de um dia.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Tem o que fazer além do sítio?</div><div class="pag-sub">Muito mais do que você imagina.</div><div class="pag-texto">Museu Missioneiro, Fonte Missioneira, Borrario Minhas Origens e Espetáculo de Som e Luz. Com 3 dias você não repete nada.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Ficou com dúvida?</div><div class="pag-sub">Me chama no direct.</div><div class="pag-texto">Pode perguntar qualquer coisa. Sem compromisso.</div></div>
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num">12</div><div class="card-info"><div class="card-titulo">De segunda a quinta — outra experiência</div><span class="card-semana tag-pousada">A pousada</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Segunda a quinta nas Missões.</div><div class="pag-sub">Outro ritmo, outra experiência.</div><div class="pag-texto">Vir de segunda a quinta traz mais tranquilidade e uma condição especial de diária. Mesma pousada, mesma estrutura.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Sítio com mais calma.</div><div class="pag-sub">Você visita no seu ritmo.</div><div class="pag-texto">No meio da semana você caminha pelo sítio arqueológico com mais espaço, para onde quiser e aproveita cada detalhe sem pressa.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Diária com condição especial.</div><div class="pag-sub">Mesma estrutura, outro preço.</div><div class="pag-texto">Mesma pousada, mesmo café da manhã com receitas da região. Só que com uma condição de diária mais em conta pra quem tem flexibilidade.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">Café da manhã com calma.</div><div class="pag-sub">Sem pressa pra aproveitar.</div><div class="pag-texto">No meio da semana você aproveita cada detalhe do café com tranquilidade, sem hora marcada pra sair.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Consulta a data e vem.</div><div class="pag-sub">A gente confirma rápido.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- BLOCO 2: DESTINO -->
+<div class="bloco">
+  <div class="bloco-header b2">
+    <div class="bloco-num">02</div>
+    <div class="bloco-info">
+      <div class="bloco-titulo">DESTINO E HISTÓRIA</div>
+      <div class="bloco-sub">6 carrosséis sobre o Patrimônio Mundial e experiências</div>
+    </div>
+    <div class="bloco-count">Posts 13 ao 18</div>
+  </div>
+  <div class="grid">
+
+    <!-- 13 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num verde">13</div><div class="card-info"><div class="card-titulo">Você conhece o único Patrimônio Mundial do sul?</div><span class="card-semana tag-historia">Curiosidade histórica</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Único Patrimônio Mundial do sul do Brasil.</div><div class="pag-sub">UNESCO desde 1983. No RS.</div><div class="pag-texto">São Miguel das Missões carrega um dos títulos mais importantes do turismo mundial. E fica aqui no Rio Grande do Sul.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">O que é Patrimônio Mundial?</div><div class="pag-sub">O selo mais importante do turismo cultural.</div><div class="pag-texto">A UNESCO reconhece lugares de valor universal excepcional pra humanidade. São Miguel é um desses lugares. Não existe outro no sul do Brasil.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">300 anos de história preservada.</div><div class="pag-sub">Um dos conjuntos mais importantes do continente.</div><div class="pag-texto">A redução jesuítico-guarani de São Miguel é um dos exemplos mais bem preservados da história das Missões no sul da América.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Vem conhecer de perto.</div><div class="pag-sub">A pousada fica ao lado do Patrimônio.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 14 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num verde">14</div><div class="card-info"><div class="card-titulo">O Espetáculo de Som e Luz — o que esperar</div><span class="card-semana tag-historia">Curiosidade histórica</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Às 20h o Patrimônio ganha vida.</div><div class="pag-sub">Projeção histórica toda noite.</div><div class="pag-texto">Toda noite o sítio recebe o Espetáculo de Som e Luz, uma projeção que conta a história dos Sete Povos das Missões de forma visual e emocionante.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">A história projetada na parede.</div><div class="pag-sub">Imagens e narração ao vivo.</div><div class="pag-texto">Você senta na frente do Patrimônio e assiste a história dos Sete Povos ser contada em imagens projetadas diretamente nas paredes históricas.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Pôr do sol de tarde, espetáculo à noite.</div><div class="pag-sub">Os dois no mesmo dia.</div><div class="pag-texto">Quem se hospeda aqui consegue ver o pôr do sol de tarde e o espetáculo à noite no mesmo dia. Sem pressa, sem logística.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Hospeda e vê os dois.</div><div class="pag-sub">A pousada fica ao lado.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 15 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num verde">15</div><div class="card-info"><div class="card-titulo">A história dos Sete Povos em 4 páginas</div><span class="card-semana tag-historia">Curiosidade histórica</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">O que foram os Sete Povos das Missões?</div><div class="pag-sub">A história que poucos conhecem.</div><div class="pag-texto">No século 17, jesuítas e guaranis construíram juntos uma das civilizações mais avançadas do continente. Aqui no sul do Brasil.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Sete reduções, uma civilização.</div><div class="pag-sub">Do século 17 ao 18.</div><div class="pag-texto">Os Sete Povos eram reduções jesuítico-guaranis que formavam uma sociedade organizada com escola, arte, música e produção própria.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">A destruição e o que sobrou.</div><div class="pag-sub">O que você vê hoje resistiu ao tempo.</div><div class="pag-texto">Com a expulsão dos jesuítas, as reduções foram destruídas. O que sobrou em São Miguel é hoje Patrimônio Mundial da Humanidade.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Vem caminhar por essa história.</div><div class="pag-sub">A pousada fica ao lado do Patrimônio.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 16 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num verde">16</div><div class="card-info"><div class="card-titulo">O Museu Missioneiro — o acervo que surpreende</div><span class="card-semana tag-historia">Curiosidade histórica</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Não é museu de vitrine.</div><div class="pag-sub">É acervo dos Sete Povos.</div><div class="pag-texto">Peças que sobreviveram à destruição das reduções. Esculturas guaranis com técnica barroca europeia. Um acervo que não tem igual no sul.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">Arte barroca indígena.</div><div class="pag-sub">Técnica europeia, alma guarani.</div><div class="pag-texto">Os jesuítas ensinaram escultura barroca. Os guaranis absorveram e criaram algo único, misturando duas culturas num resultado que não existe em nenhum outro lugar.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Peças de sete povos reunidas.</div><div class="pag-sub">Uma civilização num só lugar.</div><div class="pag-texto">O que foi espalhado pelos Sete Povos foi reunido aqui. Um dos acervos mais importantes do sul do Brasil, que a maioria visita correndo.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Reserve uma manhã pra isso.</div><div class="pag-sub">Pertinho do Patrimônio.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 17 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num verde">17</div><div class="card-info"><div class="card-titulo">A energia das Missões — o que os visitantes sentem</div><span class="card-semana tag-historia">Curiosidade histórica</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">Quem vai às Missões sente algo diferente.</div><div class="pag-sub">Difícil de explicar, fácil de sentir.</div><div class="pag-texto">Milhares de visitantes descrevem a mesma coisa ao sair do sítio arqueológico. Uma sensação que nenhum outro destino do sul provoca.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">As paredes ainda guardam história.</div><div class="pag-sub">Pedaços de reboco original ainda visíveis.</div><div class="pag-texto">Nas paredes do sítio ainda existem pedaços do reboco original da época dos jesuítas. Você está literalmente tocando na história.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">A Cruz Missioneira.</div><div class="pag-sub">Símbolo de fé e resistência.</div><div class="pag-texto">A Cruz Missioneira ainda está de pé no sítio. Símbolo da fé guarani e da resistência de uma cultura que atravessou séculos.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Vem sentir de perto.</div><div class="pag-sub">A pousada fica ao lado do Patrimônio.</div><div class="pag-texto">Me chama no WhatsApp ou no direct.</div></div>
+      </div>
+    </div>
+
+    <!-- 18 -->
+    <div class="card">
+      <div class="card-top"><div class="card-num azul">18</div><div class="card-info"><div class="card-titulo">Para agências — São Miguel nos seus roteiros</div><span class="card-semana tag-agencias">Agências / B2B</span></div></div>
+      <div class="paginas"><div class="paginas-label">Páginas</div>
+        <div class="pagina"><span class="pag-badge pag-capa">Capa</span><div class="pag-titulo">São Miguel nos seus roteiros de agosto.</div><div class="pag-sub">Um diferencial real pro seu catálogo.</div><div class="pag-texto">Único Patrimônio Mundial do sul do Brasil desde 1983. Um destino com argumento de venda que não precisa de explicação longa.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 2</span><div class="pag-titulo">UNESCO que se vende sozinho.</div><div class="pag-sub">Patrimônio Mundial desde 1983.</div><div class="pag-texto">O selo UNESCO é o argumento mais poderoso do turismo cultural. Não tem outro igual no sul. Seu cliente não vai questionar.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 3</span><div class="pag-titulo">Confirmação rápida.</div><div class="pag-sub">RS, SC, PR e SP.</div><div class="pag-texto">Parceria direta, sem burocracia. A gente atende rápido e confirma disponibilidade no mesmo dia.</div></div>
+        <div class="pagina"><span class="pag-badge pag-meio">Página 4</span><div class="pag-titulo">27 apartamentos, estrutura completa.</div><div class="pag-sub">Capacidade pra grupos e comitivas.</div><div class="pag-texto">A pousada tem estrutura pra receber grupos com conforto, organização e café da manhã pra todo mundo.</div></div>
+        <div class="pagina"><span class="pag-badge pag-cta">CTA</span><div class="pag-titulo">Fala com a gente sobre parceria.</div><div class="pag-sub">Atendimento direto.</div><div class="pag-texto">Me chama no WhatsApp.</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
+</div>
+
+<!-- ABA VÍDEOS -->
+<div id="videos" class="tab-content">
+<div class="main">
+<div class="bloco">
+  <div class="bloco-header b4">
+    <div class="bloco-num">01</div>
+    <div class="bloco-info">
+      <div class="bloco-titulo">10 IDEIAS DE VÍDEO — AGOSTO 2025</div>
+      <div class="bloco-sub">Reels e YouTube — com legenda pronta</div>
+    </div>
+    <div class="bloco-count">10 vídeos</div>
+  </div>
+  <div class="video-grid">
+
+    <!-- V1 -->
+    <div class="video-card">
+      <div class="video-thumb vt1"><div class="vt-num">01</div><div class="vt-play">▶</div><span class="vt-tag vtag-estrutura">Estrutura</span></div>
+      <div class="video-body">
+        <div class="video-titulo">Tour completo — da entrada ao Patrimônio</div>
+        <div class="video-formato">Reel · 30 a 45s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Entrada da pousada.</strong> Câmera chegando pela rua, fachada ao fundo.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Corredor coberto.</strong> Câmera andando devagar pelo tijolo aparente.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Quarto por dentro.</strong> Porta abrindo, cama arrumada, decoração regional.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Saída pela porta da pousada.</strong> Câmera acompanhando até o Patrimônio visível ao fundo.</div></div>
+        <div class="cena"><div class="cena-n m">5</div><div class="cena-txt"><strong>Fachada do sítio arqueológico.</strong> Fecha mostrando a proximidade real.</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Da porta da pousada ao Patrimônio Mundial. É assim que é ficar aqui."</div></div>
+      </div>
+    </div>
+
+    <!-- V2 -->
+    <div class="video-card">
+      <div class="video-thumb vt2"><div class="vt-num">02</div><div class="vt-play">▶</div><span class="vt-tag vtag-exp">Experiência</span></div>
+      <div class="video-body">
+        <div class="video-titulo">Um dia completo — do café ao espetáculo</div>
+        <div class="video-formato">Reel · 45s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Café da manhã.</strong> Mesa com pão do índio, favo de mel e bolo de butiá.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Saída a pé pra visita.</strong> Câmera acompanhando pela calçada até o sítio.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Visita ao sítio.</strong> Cenas do Patrimônio com luz de tarde.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Pôr do sol.</strong> Luz alaranjada no sítio arqueológico.</div></div>
+        <div class="cena"><div class="cena-n m">5</div><div class="cena-txt"><strong>Espetáculo de Som e Luz.</strong> Projeção à noite no Patrimônio.</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Café, Patrimônio, pôr do sol e espetáculo. Tudo isso num único dia hospedado aqui."</div></div>
+      </div>
+    </div>
+
+    <!-- V3 -->
+    <div class="video-card">
+      <div class="video-thumb vt3"><div class="vt-num">03</div><div class="vt-play">▶</div><span class="vt-tag vtag-casal">Casal</span></div>
+      <div class="video-body">
+        <div class="video-titulo">Casal nas Missões — vídeo emocional</div>
+        <div class="video-formato">Reel · 30s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Casal chegando na pousada.</strong> Clima de chegada, acolhimento.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Caminhando pelo sítio.</strong> Câmera atrás do casal andando entre as pedras.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Pôr do sol juntos.</strong> Silhueta do casal com o sítio ao fundo.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Café da manhã para dois.</strong> Mesa íntima, manhã tranquila.</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Há presentes que não cabem em caixa. As Missões é um deles."</div></div>
+      </div>
+    </div>
+
+    <!-- V4 -->
+    <div class="video-card">
+      <div class="video-thumb vt4"><div class="vt-num">04</div><div class="vt-play">▶</div><span class="vt-tag vtag-hist">Histórico</span></div>
+      <div class="video-body">
+        <div class="video-titulo">Curiosidade histórica — os guaranis e a escola</div>
+        <div class="video-formato">Reel · 30s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Texto na capa:</strong> "Sabia que tinha escola aqui dentro?"</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Imagem da praça central.</strong> Texto: "Essa praça era o recreio. Século 18."</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Imagens das paredes e arcos.</strong> Texto: "Livros vinham da Europa."</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>CTA final.</strong> "Vem conhecer. Pousada das Missões, ao lado do Patrimônio."</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Dentro do Patrimônio Mundial existia um colégio de verdade. Você caminha no pátio deles."</div></div>
+      </div>
+    </div>
+
+    <!-- V5 -->
+    <div class="video-card">
+      <div class="video-thumb vt5"><div class="vt-num">05</div><div class="vt-play">▶</div><span class="vt-tag vtag-estrutura">Estrutura</span></div>
+      <div class="video-body">
+        <div class="video-titulo">O quarto por dentro — suíte especial</div>
+        <div class="video-formato">Reel · 20 a 30s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Porta da suíte abrindo devagar.</strong> Luz natural entrando.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Cama arrumada em detalhe.</strong> Movimento suave de cima pra baixo.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Banheira ou banheiro.</strong> Organizado, limpo, iluminado.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Janela com vista.</strong> Luz natural e jardim ao fundo.</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Suíte com identidade missioneira. Pra quem quer um pouco mais."</div></div>
+      </div>
+    </div>
+
+    <!-- V6 -->
+    <div class="video-card">
+      <div class="video-thumb vt6"><div class="vt-num">06</div><div class="vt-play">▶</div><span class="vt-tag vtag-exp">Experiência</span></div>
+      <div class="video-body">
+        <div class="video-titulo">O café da manhã — câmera percorrendo a mesa</div>
+        <div class="video-formato">Reel · 20s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Mesa sendo montada.</strong> Câmera de cima, mãos colocando os itens.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Close no pão do índio.</strong> Sendo partido ao meio.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Favo de mel escorrendo.</strong> Imagem muito apetitosa.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Bolo de butiá cortado.</strong> Textura por dentro.</div></div>
+        <div class="cena"><div class="cena-n m">5</div><div class="cena-txt"><strong>Xícara de café sendo servida.</strong> Vapor saindo.</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Pão do índio, favo de mel e bolo de butiá. A mesa já tá pronta antes de você descer."</div></div>
+      </div>
+    </div>
+
+    <!-- V7 -->
+    <div class="video-card">
+      <div class="video-thumb vt7"><div class="vt-num">07</div><div class="vt-play">▶</div><span class="vt-tag vtag-hist">Histórico</span></div>
+      <div class="video-body">
+        <div class="video-titulo">O Espetáculo de Som e Luz — imagens noturnas</div>
+        <div class="video-formato">Reel · 20 a 30s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Chegada ao sítio à noite.</strong> Luzes e silhueta do Patrimônio.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Projeção começando.</strong> Cores nas paredes históricas.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Close nas imagens projetadas.</strong> Detalhes da projeção sobre a pedra.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Reação de quem assiste.</strong> Rosto de pessoa emocionada ou admirada.</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Toda noite o Patrimônio conta sua história. Não tem igual no sul do Brasil."</div></div>
+      </div>
+    </div>
+
+    <!-- V8 -->
+    <div class="video-card">
+      <div class="video-thumb vt8"><div class="vt-num">08</div><div class="vt-play">▶</div><span class="vt-tag vtag-estrutura">Estrutura</span></div>
+      <div class="video-body">
+        <div class="video-titulo">Grupo chegando na pousada — vídeo de prova social</div>
+        <div class="video-formato">Reel · 20 a 30s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Ônibus ou carros chegando.</strong> Grupo desembarcando na entrada da pousada.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Recepção do grupo.</strong> Clima de acolhimento, pessoas sorridentes.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Café da manhã com o grupo.</strong> Todo mundo junto na mesa.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Grupo no sítio arqueológico.</strong> Foto coletiva ou caminhada.</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"A pousada recebe todo mundo. Família, amigos ou comitiva. Estrutura pra todos."</div></div>
+      </div>
+    </div>
+
+    <!-- V9 -->
+    <div class="video-card">
+      <div class="video-thumb vt9"><div class="vt-num">09</div><div class="vt-play">▶</div><span class="vt-tag vtag-hist">Histórico</span></div>
+      <div class="video-body">
+        <div class="video-titulo">O Museu Missioneiro por dentro</div>
+        <div class="video-formato">Reel · 20 a 30s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Entrada do museu.</strong> Câmera entrando devagar.</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Close nas esculturas guaranis.</strong> Detalhes da arte barroca indígena.</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Imagens sacras e objetos históricos.</strong> Câmera passando devagar pelo acervo.</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>CTA.</strong> Texto: "Reserve uma manhã pra isso. Vale cada minuto."</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Arte barroca feita por mãos guaranis. Um acervo que não tem igual no sul do Brasil."</div></div>
+      </div>
+    </div>
+
+    <!-- V10 -->
+    <div class="video-card">
+      <div class="video-thumb vt10"><div class="vt-num">10</div><div class="vt-play">▶</div><span class="vt-tag vtag-exp">Experiência</span></div>
+      <div class="video-body">
+        <div class="video-titulo">Drone sobre São Miguel — chegada épica</div>
+        <div class="video-formato">Reel + YouTube · 30 a 45s</div>
+        <div class="cena"><div class="cena-n">1</div><div class="cena-txt"><strong>Drone abrindo sobre São Miguel.</strong> Texto: "São Miguel das Missões, RS."</div></div>
+        <div class="cena"><div class="cena-n">2</div><div class="cena-txt"><strong>Aproximando no Patrimônio.</strong> Texto: "Único Patrimônio Mundial do sul do Brasil."</div></div>
+        <div class="cena"><div class="cena-n v">3</div><div class="cena-txt"><strong>Descendo até a pousada.</strong> Texto: "A Pousada das Missões fica ao lado."</div></div>
+        <div class="cena"><div class="cena-n v">4</div><div class="cena-txt"><strong>Fachada da pousada.</strong> Texto: "Reserve pelo WhatsApp."</div></div>
+        <div class="leg-box"><div class="leg-label">Legenda</div><div class="leg-txt">"Do Patrimônio Mundial até a sua cama. Tudo ao lado. Tudo a pé."</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+</div>
+
+<div class="footer">
+  <div class="footer-txt">Pousada das Missões · <span>@pousadadasmissoes</span> · pousadadasmissoes.com.br · (55) 98161-5722</div>
+</div>
+
+<script>
+function showTab(id) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
